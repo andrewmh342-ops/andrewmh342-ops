@@ -68,6 +68,11 @@
 ## 📊 GitHub Activity
 
 <div align="center">
+<img src="https://img.icons8.com/parakeet-filled/1200/general-ocr.jpg" width="60" />
+<img src="https://cdn-icons-png.flaticon.com/512/16147/16147339.png" width="60" />
+</div>
+
+<div align="center">
 <img src="https://github-readme-stats.vercel.app/api?username=andrewmh342-ops&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=andrewmh342-ops&theme=tokyonight&hide_border=true" width="49%" />
 </div>
