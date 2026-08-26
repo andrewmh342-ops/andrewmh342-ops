@@ -72,15 +72,6 @@
 <img src="https://cdn-icons-png.flaticon.com/512/16147/16147339.png" width="60" />
 </div>
 
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=andrewmh342-ops&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=andrewmh342-ops&theme=tokyonight&hide_border=true" width="49%" />
-</div>
-
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrewmh342-ops&layout=compact&theme=tokyonight&hide_border=true" width="60%" />
-</div>
-
 <br>
 
 ## 📫 Contact
