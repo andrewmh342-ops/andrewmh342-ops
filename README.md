@@ -9,7 +9,7 @@
 <img src="https://img.shields.io/badge/🔐_Security_First-black?style=for-the-badge" />
 <img src="https://img.shields.io/badge/💳_Fintech-2a5298?style=for-the-badge" />
 
-<img src="https://komarev.com/ghpvc/?username=andrewmh342-ops&color=2a5298&style=for-the-badge" />
+<img src="https://profile-counter.glitch.me/andrewmh342-ops/count.svg" />
 
 </div>
 
@@ -40,6 +40,8 @@
 ![line](https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3)
 
 ## 🪄 Tech Stack
+
+![wave](https://capsule-render.vercel.app/api?type=slice&color=0:1e3c72,100:2a5298&height=3&section=header)
 
 <table>
 <tr>
@@ -77,6 +79,10 @@
 ## 📫 Contact
 
 <div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=2A5298&center=true&vCenter=true&width=350&lines=Let's+connect!;편하게+연락주세요+%F0%9F%98%8A" />
+
+<br><br>
 
 <a href="mailto:andrewmh342@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
