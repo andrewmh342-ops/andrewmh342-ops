@@ -3,13 +3,17 @@
 
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=220&section=header&text=andrewmh&fontSize=60&fontColor=ffffff&desc=Backend%20Developer%20%7C%20Aiming%20for%20Fintech&descAlignY=55&fontAlignY=35&animation=fadeIn)
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2A5298&center=true&vCenter=true&width=440&lines=Backend+Developer;Aiming+for+Fintech;Security+%26+Data+First!" />
+
 <img src="https://img.shields.io/badge/🏦_금융권_개발자_지망-1e3c72?style=for-the-badge&labelColor=2a5298" />
 <img src="https://img.shields.io/badge/🔐_Security_First-black?style=for-the-badge" />
 <img src="https://img.shields.io/badge/💳_Fintech-2a5298?style=for-the-badge" />
 
+<img src="https://komarev.com/ghpvc/?username=andrewmh342-ops&color=2a5298&style=for-the-badge" />
+
 </div>
 
-<br>
+![line](https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3)
 
 ## 🏦 About Me
 
@@ -33,7 +37,7 @@
 </tr>
 </table>
 
-<br>
+![line](https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3)
 
 ## 🪄 Tech Stack
 
@@ -63,16 +67,12 @@
 </tr>
 </table>
 
-<br>
-
-## 📊 GitHub Activity
-
 <div align="center">
 <img src="https://img.icons8.com/parakeet-filled/1200/general-ocr.jpg" width="60" />
 <img src="https://cdn-icons-png.flaticon.com/512/16147/16147339.png" width="60" />
 </div>
 
-<br>
+![line](https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3)
 
 ## 📫 Contact
 
@@ -86,6 +86,8 @@
 </a>
 
 </div>
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:2a5298,100:1e3c72&height=100&section=footer)
 
 <!--
 **andrewmh342-ops/andrewmh342-ops** is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
