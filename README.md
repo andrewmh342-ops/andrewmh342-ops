@@ -1,5 +1,11 @@
 ![header](https://capsule-render.vercel.app/api?type=rounded&color=auto&height=360&text=just+do+it%21&fontSize=70&fontAlign=50&fontAlignY=50&desc=&descSize=20&descAlign=50&descAlignY=60)
 
+### ✨ andrewmh
+
+
+### 🪄 Main Skills
+
+[![My Skills](https://skillicons.dev/icons?i=java,py,c,css,html,js,react,spring,sqlite,unity&theme=dark)](https://skillicons.dev)
 <!--
 **andrewmh342-ops/andrewmh342-ops** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
