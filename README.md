@@ -68,8 +68,8 @@
 ## 📊 GitHub Activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=andrewmh342-ops&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=andrewmh342-ops&theme=tokyonight&hide_border=true" width="49%" />
+<img src="[https://github-readme-stats.vercel.app/api?username=andrewmh342-ops&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRz_OXBzU7RdsFGmhCBB933ao2VN46cOoYqsBHy74BfE1u0RVwqP5mg75k&s=10)" />
+<img src="[https://github-readme-streak-stats.herokuapp.com/?user=andrewmh342-ops&theme=tokyonight&hide_border=true" width="49%](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIsdSvRLxVF0I_Xbz42npFhttlV6QVsM0mnvCJyd4Pb_FBk5_PRrt6NRcp&s=10)" />
 </div>
 
 <div align="center">
