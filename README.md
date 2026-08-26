@@ -1,32 +1,93 @@
 <!-- Header -->
-![header](https://capsule-render.vercel.app/api?type=rounded&color=auto&height=220&text=Hello%2C%20I'm%20andrewmh!&fontSize=45&fontAlign=50&fontAlignY=40&desc=Backend%20Engineer%20aiming%20for%20Fintech%20%F0%9F%92%B0&descSize=18&descAlign=50&descAlignY=65&animation=fadeIn)
-
 <div align="center">
 
-### 🏦 금융 IT 개발자를 꿈꾸는 백엔드 지망생, andrewmh 입니다! 
-### 안정적이고 신뢰가는 서비스를 만들고 싶어요 ✨
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3c72,100:2a5298&height=220&section=header&text=andrewmh&fontSize=60&fontColor=ffffff&desc=Backend%20Developer%20%7C%20Aiming%20for%20Fintech&descAlignY=55&fontAlignY=35&animation=fadeIn)
+
+<img src="https://img.shields.io/badge/🏦_금융권_개발자_지망-1e3c72?style=for-the-badge&labelColor=2a5298" />
+<img src="https://img.shields.io/badge/🔐_Security_First-black?style=for-the-badge" />
+<img src="https://img.shields.io/badge/💳_Fintech-2a5298?style=for-the-badge" />
 
 </div>
 
 <br>
 
-## 🎯 Goal
-💼 목표: 금융권 IT 개발자
-📚 준비 중: 금융 도메인 지식 + 백엔드 실력 다지기
-🌱 요즘 관심사: Spring, DB 설계, 보안
+## 🏦 About Me
 
-## 🪄 Main Skills
-[![My Skills](https://skillicons.dev/icons?i=java,py,c,css,html,js,react,spring,sqlite&theme=dark)](https://skillicons.dev)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 📊 GitHub Stats
+### 💼 목표
+안정적이고 신뢰가는 **금융권 백엔드 시스템**을 만드는 개발자가 되고 싶습니다.
+데이터의 정합성과 보안을 최우선으로 생각해요.
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 현재 집중하는 것
+- 🏛️ 금융 도메인 지식 습득
+- 🔩 백엔드 아키텍처 설계
+- 🛡️ 시스템 보안 강화
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 🪄 Tech Stack
+
+<table>
+<tr>
+<td align="center" width="33%">
+
+**Language**
+<br>
+<img src="https://skillicons.dev/icons?i=java,py,c" />
+
+</td>
+<td align="center" width="33%">
+
+**Backend / DB**
+<br>
+<img src="https://skillicons.dev/icons?i=spring,sqlite" />
+
+</td>
+<td align="center" width="33%">
+
+**Frontend**
+<br>
+<img src="https://skillicons.dev/icons?i=html,css,js,react" />
+
+</td>
+</tr>
+</table>
+
+<br>
+
+## 📊 GitHub Activity
+
 <div align="center">
-
+<img src="https://github-readme-stats.vercel.app/api?username=andrewmh342-ops&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=andrewmh342-ops&theme=tokyonight&hide_border=true" width="49%" />
 </div>
 
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrewmh342-ops&layout=compact&theme=tokyonight&hide_border=true" width="60%" />
+</div>
+
+<br>
+
 ## 📫 Contact
+
 <div align="center">
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrewmh342@gmail.com)
+<a href="mailto:andrewmh342@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://github.com/andrewmh342-ops">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
 </div>
 
