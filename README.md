@@ -16,7 +16,7 @@
 🌱 요즘 관심사: Spring, DB 설계, 보안
 
 ## 🪄 Main Skills
-[![My Skills](https://skillicons.dev/icons?i=java,py,c,css,html,js,react,spring,sqlite,unity&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,py,c,css,html,js,react,spring,sqlite&theme=dark)](https://skillicons.dev)
 
 ## 📊 GitHub Stats
 <div align="center">
