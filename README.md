@@ -69,6 +69,10 @@
 </tr>
 </table>
 
+![line](https://capsule-render.vercel.app/api?type=rect&color=0:1e3c72,100:2a5298&height=3)
+
+## 📊 GitHub Activity
+
 <div align="center">
 <img src="https://img.icons8.com/parakeet-filled/1200/general-ocr.jpg" width="60" />
 <img src="https://cdn-icons-png.flaticon.com/512/16147/16147339.png" width="60" />
@@ -80,6 +84,7 @@
 
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=2A5298&center=true&vCenter=true&width=350&lines=Let's+connect!;편하게+연락주세요+%F0%9F%98%8A" />
 
 <br><br>
 
