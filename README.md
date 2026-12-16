@@ -6,6 +6,44 @@
 
 <p align="center"><a href="https://marsh-textbook-af6.notion.site/6ed63c9b6549821abd0b011f9ce4758e">📒 상세 포트폴리오</a> · <a href="mailto:andrewmh342@gmail.com">✉️ andrewmh342@gmail.com</a></p>
 
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2A5298&center=true&vCenter=true&width=440&lines=Backend+Developer;Aiming+for+Fintech;Security+%26+Data+First!" />
+<br>
+<img src="https://img.shields.io/badge/🏦_금융권_개발자_지망-1e3c72?style=for-the-badge&labelColor=2a5298" />
+<img src="https://img.shields.io/badge/🔐_Security_First-black?style=for-the-badge" />
+<img src="https://img.shields.io/badge/💳_Fintech-2a5298?style=for-the-badge" />
+</div>
+
+## 🙋 About Me
+
+<p><b>김동하</b> · 협성대학교 컴퓨터공학과 졸업 예정 · 우리WON 청년 IT 아카데미</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>💼 목표</h3>
+안정적이고 신뢰가는 <b>금융권 백엔드 시스템</b>을 만드는 개발자가 되고 싶습니다.<br>데이터의 정합성과 보안을 최우선으로 생각해요.
+</td>
+<td width="50%" valign="top">
+<h3>🌱 현재 집중하는 것</h3>
+<ul><li>🏛️ 금융 도메인 지식 습득</li><li>🔩 백엔드 아키텍처 설계</li><li>🛡️ 시스템 보안 강화</li></ul>
+</td>
+</tr>
+</table>
+
+## 🪄 Tech Stack
+
+<table>
+<tr><th width="33%">Language</th><th width="33%">Backend / DB</th><th width="33%">Frontend</th></tr>
+<tr>
+<td align="center"><img src="https://skillicons.dev/icons?i=java,py,c" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=spring,sqlite" /></td>
+<td align="center"><img src="https://skillicons.dev/icons?i=html,css,js,react" /></td>
+</tr>
+</table>
+
+---
+
 ## 🏆 SONA <sub>최우수상</sub>
 
 <h3>보험 설명서를 AI 가상 소비자가 먼저 읽고, 헷갈리는 문장을 찾아 줍니다</h3>
