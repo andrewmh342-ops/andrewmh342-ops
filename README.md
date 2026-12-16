@@ -4,7 +4,21 @@
 
 </div>
 
-<p align="center"><a href="https://marsh-textbook-af6.notion.site/6ed63c9b6549821abd0b011f9ce4758e">📒 상세 포트폴리오</a> · <a href="mailto:andrewmh342@gmail.com">✉️ andrewmh342@gmail.com</a></p>
+<table>
+<tr>
+<td width="220" align="center" valign="middle"><img src="images/profile.png" width="200" alt="김동하 프로필 사진" /></td>
+<td valign="middle">
+<h2>김동하</h2>
+<p><b>금융권 백엔드 개발자 지망</b><br>현직을 이해하고 누구와도 소통이 되는 개발자를 꿈꿉니다.</p>
+<p>🎓 <b>학력</b>　협성대학교 컴퓨터공학과 졸업 예정 (2021.03 ~ 2027.02)<br>
+🏆 <b>수상</b>　우리WON 청년 IT 아카데미 최종 프로젝트 최우수상 (2026.12)<br>
+📜 <b>자격증</b>　SQL 개발자(SQLD, 2025.04) · 데이터분석 준전문가(ADsP, 2025.09)<br>
+🧑‍💻 <b>교육</b>　우리WON 청년 IT 아카데미 600시간 (2026.08 ~ 2026.12)<br>
+✉️ <b>메일</b>　<a href="mailto:andrewmh342@gmail.com">andrewmh342@gmail.com</a><br>
+📒 <a href="https://marsh-textbook-af6.notion.site/6ed63c9b6549821abd0b011f9ce4758e">상세 포트폴리오 (Notion)</a></p>
+</td>
+</tr>
+</table>
 
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2A5298&center=true&vCenter=true&width=440&lines=Backend+Developer;Aiming+for+Fintech;Security+%26+Data+First!" />
@@ -15,8 +29,6 @@
 </div>
 
 ## 🙋 About Me
-
-<p><b>김동하</b> · 협성대학교 컴퓨터공학과 졸업 예정 · 우리WON 청년 IT 아카데미</p>
 
 <table>
 <tr>
